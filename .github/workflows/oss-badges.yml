@@ -11,7 +11,7 @@ jobs:
   generate:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
       - uses: mabd-dev/gh-oss-stats-action@v0.2.3
         with:
           github-token: ${{ secrets.GITHUB_TOKEN }}
